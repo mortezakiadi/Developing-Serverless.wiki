@@ -1,12 +1,13 @@
 Welcome to the Developing-Serverless wiki!
 
-<img width="389" alt="image" src="https://user-images.githubusercontent.com/78783675/163695810-114ed0fb-7c67-4336-abdb-e8d56392f9c3.png">
+<img width="459" alt="image" src="https://user-images.githubusercontent.com/78783675/177029549-43d721ae-8496-4e67-a526-16c7fe57e4b1.png">
+
+<img width="793" alt="image" src="https://user-images.githubusercontent.com/78783675/177029572-a496dc86-7b6c-40f3-a10c-2a3ae6f8138e.png">
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/78783675/177029584-5259944e-2a9e-4655-83cf-55341c1c3e0f.png">
 
 
-<img width="775" alt="image" src="https://user-images.githubusercontent.com/78783675/163695840-a52c094e-7ad4-462f-b3e0-ba7cfbda4e32.png">
 
-<img width="472" alt="image" src="https://user-images.githubusercontent.com/78783675/163695858-d245b7ca-7190-42ae-89c2-687a62c68577.png">
-
-
-
+### Choosing between REST APIs and HTTP APIs
+https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
 
