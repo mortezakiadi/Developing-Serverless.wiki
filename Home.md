@@ -34,7 +34,7 @@ This is the flow that the user authenticates with 3rd part IdPs and then exchang
 **NOTE:** In the above flow, when CUP gets the user info, it can apply to **scoping** or **IAM policy** to the user for authorization. That is the reason we let CUP to interfere the flow to be able to "authorize" the user that has been authenticated with 3rd part.
 
 
-This is the flow to use CIP to get AWS Credentials to access AWS services. We can use any 3rd part to authenticate the user or Cognito CUP. Then we exchange that with AWS Credentials. We can use that AWS credential to authenticate with any AWS services, including API GW. In this case, we should use IAM Authorizer in API GW.
+This is the flow to use CIP to get AWS Credentials to access AWS services. We can use any 3rd party to authenticate the user or Cognito CUP. Then we exchange that with AWS Credentials. We can use that AWS credential to authenticate with any AWS services, including API GW. In this case, since we pass the access key and secret key to API GW, we should use IAM Authorizer in API GW to authz the request.
 
 ![image](https://user-images.githubusercontent.com/78783675/177075722-2e601bea-182d-4773-b83a-747de567e6a4.png)
 
