@@ -26,11 +26,15 @@ This is the flow that the user authenticates with Cognito User Pool:
 
 This is the flow that the user authenticates with 3rd part IdPs and then exchange that with CUP. Please consider that in the following flow, the CUP can directly federate to 3rd parties but I show the harder path in the following flow: 
 
-![image](https://user-images.githubusercontent.com/78783675/177070574-7c0fd8e5-01b8-4aad-abb5-4b9851e73161.png)
+
+![image](https://user-images.githubusercontent.com/78783675/177075496-007174fb-b972-403f-9165-0dad71e51a51.png)
 
 **NOTE:** In the above flow, when CUP gets the user info, it can apply to **scoping** or **IAM policy** to the user for authorization. That is the reason we let CUP to interfere the flow to be able to "authorize" the user that has been authenticated with 3rd part.
 
 
+This is the flow to use CIP to get AWS Credentials to access AWS services. We can use any 3rd part to authenticate the user or Cognito CUP. Then we exchange that with AWS Credentials. We can use that AWS credential to authenticate with any AWS services, including API GW. In this case, we should use IAM Authorizer in API GW.
+
+![image](https://user-images.githubusercontent.com/78783675/177075722-2e601bea-182d-4773-b83a-747de567e6a4.png)
 
 ### Lambda Authorizer:
 Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
