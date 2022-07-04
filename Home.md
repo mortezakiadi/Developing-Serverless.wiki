@@ -28,6 +28,9 @@ This is the flow that the user authenticates with 3rd part IdPs and then exchang
 
 ![image](https://user-images.githubusercontent.com/78783675/177070574-7c0fd8e5-01b8-4aad-abb5-4b9851e73161.png)
 
+**NOTE:** In the above flow, when CUP gets the user info, it can apply to **scoping** or **IAM policy** to the user for authorization. That is the reason we let CUP to interfere the flow to be able to "authorize" the user that has been authenticated with 3rd part.
+
+
 
 ### Lambda Authorizer:
 Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
