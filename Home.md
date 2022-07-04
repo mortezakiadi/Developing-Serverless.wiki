@@ -15,3 +15,19 @@ https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.ht
 Usually it is used by an application that is running on a server that wants to make a call to API GW. We use the API GW SDK to create a Sig4 request to the API GW endpoint (regular AWS SDK is used to manage the API GW, like create or update it, but not for invoking the API GW endpoint). We assign a role to the server that is making call and use API GW SDK to sign the request. The role has permissions if it can call specific method of API GW in a stage.
 
 <img width="660" alt="image" src="https://user-images.githubusercontent.com/78783675/177067269-d775ed51-d082-4dd6-bc09-75c567d80d19.png">
+
+### Cognito User Pool Authorizer:
+
+
+### Lambda Authorizer:
+Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
+
+<img width="698" alt="image" src="https://user-images.githubusercontent.com/78783675/177068693-dc4569c9-a932-4d78-8d94-9f049eed1f8d.png">
+
+
+1- The user sends the request to API GW with some parameters like token, user name, password, etc
+2- The API GW validates the format of the request before sending to Lambda Authorization
+3- The request is sent to Lambda for authorization. Lambda can contact any 3rd party for authentication and authorization.
+4- Lambda returns a principal and a policy. The principal identifies this user uniquely.
+5- The policy is evaluated and it can be cached as well.
+6- If the requested is allowed, the backend is accessed.
