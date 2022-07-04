@@ -14,4 +14,4 @@ https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.ht
 ### IAM Authorizer:
 Usually it is used by an application that is running on a server that wants to make a call to API GW. We use the API GW SDK to create a Sign4 request to the API GW endpoint (regular AWS SDK is used to manage the API GW not for invoking the API GW endpoint). We assign a role to the server that is making call and use API GW SDK to sign the request.
 
-<img width="660" alt="image" src="https://user-images.githubusercontent.com/78783675/177067034-78c375ba-01f8-4097-b551-3953d5f36b22.png">
+<img width="660" alt="image" src="https://user-images.githubusercontent.com/78783675/177067092-cee61d30-a08b-4972-82be-8fab724a9d0f.png">
