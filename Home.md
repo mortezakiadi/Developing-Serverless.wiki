@@ -19,6 +19,10 @@ Usually it is used by an application that is running on a server that wants to m
 ### Cognito User Pool Authorizer:
 
 
+<img width="536" alt="image" src="https://user-images.githubusercontent.com/78783675/177069222-e5e9bba9-8663-4965-8427-d7d73ba3cde9.png">
+
+
+
 ### Lambda Authorizer:
 Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
 
