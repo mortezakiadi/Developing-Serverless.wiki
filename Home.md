@@ -11,6 +11,8 @@ Welcome to the Developing-Serverless wiki!
 ### Choosing between REST APIs and HTTP APIs
 https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
 
+## API GW Authorizers:
+
 ### IAM Authorizer:
 Usually it is used by an application that is running on a server that wants to make a call to API GW. We use the API GW SDK to create a Sig4 request to the API GW endpoint (regular AWS SDK is used to manage the API GW, like create or update it, but not for invoking the API GW endpoint). We assign a role to the server that is making call and use API GW SDK to sign the request. The role has permissions if it can call specific method of API GW in a stage.
 
