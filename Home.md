@@ -36,6 +36,8 @@ This is the flow to use CIP to get AWS Credentials to access AWS services. We ca
 
 ![image](https://user-images.githubusercontent.com/78783675/177075722-2e601bea-182d-4773-b83a-747de567e6a4.png)
 
+**NOTE:** As you see in the two above diagrams, we can authenticate the user with CUP or 3rd party and in both cases, we can authenticate the user with API GW. Which one to use? The answer is if you want to send some user information to the backend server, it is better we integrate the API GW with the CUP. On the other hand, if you need to integrate with any AWS service, using CIP is the option. 
+
 ### Lambda Authorizer:
 Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
 
