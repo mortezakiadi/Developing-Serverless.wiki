@@ -22,12 +22,18 @@ Usually it is used by an application that is running on a server that wants to m
 ### Lambda Authorizer:
 Every time a new request hits the API GW, a piece of code in the Lambda function is executed. 
 
-<img width="698" alt="image" src="https://user-images.githubusercontent.com/78783675/177068693-dc4569c9-a932-4d78-8d94-9f049eed1f8d.png">
+<img width="698" alt="image" src="https://user-images.githubusercontent.com/78783675/177068832-a0917259-d9d2-4f18-99a2-6f486a347b8c.png">
 
 
 1- The user sends the request to API GW with some parameters like token, user name, password, etc
+
 2- The API GW validates the format of the request before sending to Lambda Authorization
-3- The request is sent to Lambda for authorization. Lambda can contact any 3rd party for authentication and authorization.
-4- Lambda returns a principal and a policy. The principal identifies this user uniquely.
-5- The policy is evaluated and it can be cached as well.
-6- If the requested is allowed, the backend is accessed.
+
+3- The request is sent to Lambda for authorization. Lambda can contact any 3rd party for authentication and authorization
+
+4- Lambda returns a principal and a policy. The principal identifies this user uniquely
+
+5- The policy is evaluated and it can be cached as well
+
+6- If the requested is allowed, the backend is accessed
+
