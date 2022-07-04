@@ -26,8 +26,7 @@ This is the flow that the user authenticates with Cognito User Pool:
 
 This is the flow that the user authenticates with 3rd part IdPs and then exchange that with CUP. Please consider that in the following flow, the CUP can directly federate to 3rd parties but I show the harder path in the following flow: 
 
-![image](https://user-images.githubusercontent.com/78783675/177070405-beed983c-8bc6-4214-b944-e406ee3dbfe0.png)
-
+![image](https://user-images.githubusercontent.com/78783675/177070574-7c0fd8e5-01b8-4aad-abb5-4b9851e73161.png)
 
 
 ### Lambda Authorizer:
