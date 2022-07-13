@@ -1,5 +1,13 @@
 Welcome to the Developing-Serverless wiki!
 
+> Polyglot Persistence:
+https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/modernization-data-persistence.pdf
+
+![image](https://user-images.githubusercontent.com/78783675/178648502-0e3f1887-bc43-4dc2-bc2c-13b2cd3e81e8.png)
+
+
+
+
 <img width="459" alt="image" src="https://user-images.githubusercontent.com/78783675/177029549-43d721ae-8496-4e67-a526-16c7fe57e4b1.png">
 
 <img width="793" alt="image" src="https://user-images.githubusercontent.com/78783675/177029572-a496dc86-7b6c-40f3-a10c-2a3ae6f8138e.png">
