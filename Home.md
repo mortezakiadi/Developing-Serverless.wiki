@@ -3,12 +3,12 @@ Welcome to the Developing-Serverless wiki!
 > Polyglot Persistence:
 https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/modernization-data-persistence.pdf
 
-> Using AWS SAM (3 steps)
-https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html
+
 
 ![image](https://user-images.githubusercontent.com/78783675/178648502-0e3f1887-bc43-4dc2-bc2c-13b2cd3e81e8.png)
 
-
+> Using AWS SAM (3 steps)
+https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html
 
 
 <img width="459" alt="image" src="https://user-images.githubusercontent.com/78783675/177029549-43d721ae-8496-4e67-a526-16c7fe57e4b1.png">
