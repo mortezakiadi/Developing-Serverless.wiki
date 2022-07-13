@@ -16,7 +16,7 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-pers
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html
 
 
-> A nice [SAM CLI workflow](https://www.sqlshack.com/getting-started-with-the-aws-sam-cli/)
+> [SAM CLI workflow](https://www.sqlshack.com/getting-started-with-the-aws-sam-cli/)
 <img width="678" alt="image" src="https://user-images.githubusercontent.com/78783675/178756397-6ffb30b3-4025-4997-a220-d7eedd3a5c6b.png">
 
 
