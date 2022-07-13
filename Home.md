@@ -15,7 +15,7 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-pers
 > Using AWS SAM (3 steps)
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html
 
-### Lambda function invocation patterns:
+## Lambda function invocation patterns:
 
 <img width="459" alt="image" src="https://user-images.githubusercontent.com/78783675/177029549-43d721ae-8496-4e67-a526-16c7fe57e4b1.png">
 
