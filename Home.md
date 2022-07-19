@@ -1,7 +1,7 @@
 Welcome to the Developing-Serverless wiki!
 
 ### The mindmaps:
-[Link to mindmaps](https://xmind.net/m/URDw7Q/)
+[Link to mindmaps](https://www.xmind.net/m/gEuSe2)
 
 > Choosing between REST APIs and HTTP APIs
 https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
