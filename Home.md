@@ -12,7 +12,8 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-pers
 
 > Event Driven Design:
 
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/78783675/187042424-11c19532-297a-47c5-a9f9-f7f717985fea.png">
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/78783675/187042468-fc251051-2a30-45f2-af70-a395e9f7b48e.png">
+
 
 > Choosing between REST APIs and HTTP APIs
 https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
