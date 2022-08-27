@@ -14,6 +14,11 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-pers
 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/78783675/187042468-fc251051-2a30-45f2-af70-a395e9f7b48e.png">
 
+> Comparing Lambda invocation methods:
+https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
+
+<img width="999" alt="image" src="https://user-images.githubusercontent.com/78783675/187043342-ebfbb2e3-9607-4515-87c4-7faf8a637534.png">
+
 
 > Choosing between REST APIs and HTTP APIs
 https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
