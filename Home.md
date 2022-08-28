@@ -1,7 +1,7 @@
 Welcome to the Developing-Serverless wiki!
 
 ### The mindmaps:
-[Link to mindmaps](https://www.xmind.net/m/cqrysY)
+[Link to mindmaps](https://www.xmind.net/m/jxCZMw)
 
 > Polyglot Persistence:
 https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/modernization-data-persistence.pdf
